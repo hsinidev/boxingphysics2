@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Boxingphysics2
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Boxingphysics2&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Boxingphysics2 Header Banner" />
+
+  <h1>🚀 Boxingphysics2</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-JavaScript-f59e0b?style=for-the-badge" alt="Language: JavaScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/boxingphysics2"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Boxingphysics2** delivers a fast, responsive, and cross-platform browser experience built with **JavaScript** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `JavaScript`
@@ -32,146 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Boxingphysics2 - Play Online for Free
-
-## Overview
-Play Boxingphysics2 online for free. Unblocked and available on all devices. Experience the best Boxingphysics2 gameplay now!
-
-### Game Details & Guide
-Boxingphysics2: A Comprehensive Guide
-
-
-
-Game Overview
-
-
-Bboxingphysics2 is a popular browser game that challenges players to become the ultimate boxer, training their way to victory in a series of boxing matches.
-
-
-
-How to Play
-
-
-To play Boxingphysics2, simply navigate to the website and click on the "Play" button. The game will then prompt you to choose your character and set up your training regimen.
-
-
-As you progress through the game, you'll be presented with a variety of boxing scenarios, each with its own unique rules and objectives.
-
-
-The goal is to knock out your opponent by landing punches and avoiding their counterattacks. The player with the most knockouts at the end of the match wins.
-
-
-
-Tips and Tricks for Success
-
-
-Here are some tips to help you improve your chances of winning in Boxingphysics2:
-
-
-
-
-
-Train regularly: The more you train, the faster you'll improve. Focus on building up your endurance and strength.
-
-
-
-
-Master the fundamentals: Learn how to throw punches, block attacks, and defend against counterattacks.
-
-
-
-
-Pay attention to your opponent's moves: Study your opponent's strengths and weaknesses to anticipate their next attack.
-
-
-
-
-Maintain a high energy level: Keep your energy up by eating nutritious food and staying hydrated.
-
-
-
-
-
-
-Why You Should Play It
-
-
-Bboxingphysics2 is an engaging and addictive game that's perfect for players of all ages. Here are some reasons why you should give it a try:
-
-
-
-
-
-Relax and have fun: The game is designed to be easy to play, but challenging to master. You can enjoy the experience without feeling overwhelmed.
-
-
-
-
-Improve your hand-eye coordination: The game requires quick reflexes and accurate timing, which can help improve your hand-eye coordination.
-
-
-
-
-Enhance your problem-solving skills: Boxingphysics2 requires you to think strategically about your opponent's moves and plan your attacks accordingly.
-
-
-
-
-Get fit and healthy: Regularly playing the game can help you stay physically active and healthy.
-
-
-
-
-
-
-System Requirements
-
-
-Bboxingphysics2 is compatible with most modern browsers. Here are the minimum system requirements:
-
-
-
-
-
-Browser: Google Chrome, Mozilla Firefox, or Microsoft Edge
-
-
-
-
-Operating System: Windows 7 or later, macOS 10.9 or later, Linux 3.6 or later
-
-
-
-
-
-
-Conclusion
-
-
-With its engaging gameplay and addictive mechanics, Boxingphysics2 is a great choice for players of all ages. Whether you're looking to improve your hand-eye coordination, boost your problem-solving skills, or simply relax and have fun, this game has something to offer.
-
-
-So why wait? Head over to the website and start training today!
-
-## Technical Specifications
-- **Technology**: Unity WebGL, Poki SDK
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
